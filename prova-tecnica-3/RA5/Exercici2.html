@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="header" aria-label="Header">
+        <img src="logo-botiga.png" alt="Logo de la pàgina">
+    </div>
+
+    <div class="formulari" aria-label="Formulari">
+        <label htmlFor="correu">E-mail de contacte:</label>
+        <input type="email" placeholder="Escriu el teu correu" aria-label="Introdueix el teu correu electrònic">
+    </div>
+
+    <div class="accions" aria-label="accions">
+        <p>Per veure les nostres ofertes, <a href="ofertes.pdf" aria-label="Link per veure un pdf de les ofertes">fes clic aquí</a>.</p>
+        <div class="boto-blau" onclick="enviarDades()" role="button" aria-label="Enviar petició">Enviar petició</div>
+        <button class="boto-tancar-modal" aria-label="Tancar modal"> <i class="fa fa-times"></i> </button>
+    </div>
+</body>
+</html>
